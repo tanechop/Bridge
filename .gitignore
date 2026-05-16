@@ -1,0 +1,8 @@
+all_files.txt 
+Backend/.env
+Backend/node_modules
+Bridge-web/.env
+Bridge-web/node_modules
+.env
+node_modules
+.next
